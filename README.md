@@ -47,7 +47,16 @@ PC installed with SCILAB.
       title(' Frequency Response of Butterworth IIR LPF');
       
 
+
+# CALCULATION :
+<img width="994" height="1582" alt="4230dde5-b9ac-402d-81f0-b8e5708c73a3" src="https://github.com/user-attachments/assets/92cb5bba-eb22-4c64-ac58-07b44fb1bbb5" />
+<img width="899" height="1599" alt="fb58bceb-3a1d-4614-b499-28d6e6d19c5a" src="https://github.com/user-attachments/assets/b7ef385f-9ccc-48ef-9682-c46d4b1c92ae" />
+<img width="899" height="1599" alt="5c14c842-d621-430d-8aa3-a01b54b102bd" src="https://github.com/user-attachments/assets/ab9d64ca-5a01-40a1-a8c3-b6d8b7c6db4b" />
+
+
+      
 # OUTPUT: 
+<img width="1599" height="899" alt="e446cad5-4611-4816-94c9-f58a431c9dda" src="https://github.com/user-attachments/assets/0e022344-9aa8-4df6-a94f-13c5dd1b3186" />
 
 
 # RESULT: 
